@@ -1,0 +1,4 @@
+{
+  "name": "Order Execution Engine Simulator",
+  "description": "A comprehensive React dashboard simulating a Node.js/BullMQ backend. It features a mock DEX router (Raydium vs Meteora), concurrent order processing queues, and real-time status monitoring."
+}
